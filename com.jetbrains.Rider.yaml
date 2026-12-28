@@ -85,8 +85,8 @@ modules:
       # App binaries - x86_64
       - type: archive
         strip-components: 0
-        url: https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.2.tar.gz
-        sha256: d90118f561454c6d3a581940b63c0a1df38bccc3b4f8918317f30873fda2e361
+        url: https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.2.1.tar.gz
+        sha256: 40da63d9821ccf8e4efcc129928c71bc473b8e6f8e9be9dbedf8edb5d8ba0f31
         only-arches:
           - x86_64
         x-checker-data:
@@ -97,8 +97,8 @@ modules:
       # App binaries - aarch64
       - type: archive
         strip-components: 0
-        url: https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.2-aarch64.tar.gz
-        sha256: 8fc3c1559f1996d54e6be5ff3ceab57d6a772bf6167c0199b0638efff838bb55
+        url: https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.2.1-aarch64.tar.gz
+        sha256: 40ded62315c71c98dfe3e22bd6e7bfb803892bc31dd3c94f43c627a042caadc1
         only-arches:
           - aarch64
         x-checker-data:
